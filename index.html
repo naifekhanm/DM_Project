@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Price Comparison</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Price Comparison</h1>
+            <p class="subtitle">Compare prices across Flipkart, Amazon, Walmart, and eBay</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="search-section">
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Search for products (e.g., iPhone, Laptop, Headphones...)"
+                    autocomplete="off"
+                >
+                <button id="searchButton" class="search-btn">Search</button>
+            </div>
+        </div>
+
+        <div id="resultsContainer" class="results-container">
+            <div class="empty-state">
+                <p>🔍 Search for products to compare prices</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Price History Modal -->
+    <div id="priceModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalProductName">Price History</h2>
+                <button class="close-btn" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <canvas id="priceChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/data.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/chart.js"></script>
+</body>
+</html>
+
+
+
